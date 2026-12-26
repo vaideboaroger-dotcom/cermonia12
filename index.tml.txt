@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cronograma — Casamento Andreia & Nilo</title>
+<style>
+  body {
+    font-family: Georgia, serif;
+    background: #fdf6f0;
+    color: #3a2e2a;
+    padding: 30px 15px;
+    line-height: 1.6;
+  }
+  .caixa {
+    max-width: 750px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+    padding: 35px 30px;
+  }
+  h1 {
+    text-align: center;
+    color: #b5654a;
+    font-size: 1.9em;
+    margin-bottom: 5px;
+  }
+  .sub {
+    text-align: center;
+    color: #8a7a72;
+    font-style: italic;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #e8d5c4;
+    padding-bottom: 20px;
+  }
+  .etapa {
+    display: flex;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px dashed #e8d5c4;
+  }
+  .etapa:last-child { border-bottom: none; }
+  .numero {
+    width: 40px;
+    height: 40px;
+    background: #b5654a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+  }
+  .titulo {
+    color: #b5654a;
+    font-weight: bold;
+    margin-bottom: 3px;
+  }
+  .musica {
+    display: inline-block;
+    background: #f7e9df;
+    color: #8a4a32;
+    padding: 2px 10px;
+    border-radius: 10px;
+    font-size: 0.9em;
+    margin-top: 4px;
+  }
+  .obs {
+    font-size: 0.9em;
+    color: #8a7a72;
+    font-style: italic;
+    margin-top: 5px;
+    padding-left: 10px;
+    border-left: 3px solid #e8d5c4;
+  }
+  .rodape {
+    text-align: center;
+    margin-top: 30px;
+    color: #8a7a72;
+    font-size: 0.9em;
+  }
+</style>
+</head>
+<body>
+
+<div class="caixa">
+
+  <h1>Casamento Andreia &amp; Nilo</h1>
+  <div class="sub">Cronograma da Cerimônia</div>
+
+  <div class="etapa">
+    <div class="numero">1</div>
+    <div>
+      <div class="titulo">Padrinhos e Família da Noiva / Noivo</div>
+      <div>Amigos para Sempre</div>
+      <span class="musica">🎵 Anjo de Resgate</span>
+    </div>
+  </div>
+
+  <div class="etapa">
+    <div class="numero">2</div>
+    <div>
+      <div class="titulo">Imagem</div>
+      <div>Andreza e Noivo</div>
+      <span class="musica">🎵 Terra Seca — Frei Gilson</span>
+    </div>
+  </div>
+
+  <div class="etapa">
+    <div class="numero">3</div>
+    <div>
+      <div class="titulo">Florista</div>
+      <div>Lara</div>
+      <span class="musica">🎵 Ama com Jesus Amor</span>
+    </div>
+  </div>
+
+  <div class="etapa">
+    <div class="numero">4</div>
+    <div>
+      <div class="titulo">A Noiva</div>
+      <div>Marcha Nupcial com Sax</div>
+      <div class="obs">A marcha toca até a abertura da porta. No percurso da noiva até o altar, toca "Pareço um Menino" — Fabio Jr.</div>
+    </div>
+  </div>
+
+  <div class="etapa">
+    <div class="numero">5</div>
+    <div>
+      <div class="titulo">Liturgia</div>
+      <div>Leitura: Maria Selma</div>
+      <div class="obs">Sem música</div>
+    </div>
+  </div>
+
+  <div class="etapa">
+    <div class="numero">6</div>
+    <div>
+      <div class="titulo">Salmo</div>
+      <div>Dona Graça — Salmo 127</div>
+    </div>
+  </div>
+
+  <div class="etapa">
+    <div class="numero">7</div>
+    <div>
+      <div class="titulo">Evangelho</div>
+      <span class="musica">🎵 Aleluia</span>
+    </div>
+  </div>
+
+  <div class="etapa">
+    <div class="numero">8</div>
+    <div>
+      <div class="titulo">Alianças</div>
+      <span class="musica">🎵 Estrela de Luiz — Senhora Aparecida</span>
+    </div>
+  </div>
+
+  <div class="etapa">
+    <div class="numero">9</div>
+    <div>
+      <div class="titulo">Comunhão e Assinaturas do Livro</div>
+      <span class="musica">🎵 Tu És o Centro da Minha Vida — Frei Gilson</span>
+    </div>
+  </div>
+
+  <div class="etapa">
+    <div class="numero">10</div>
+    <div>
+      <div class="titulo">Final</div>
+      <span class="musica">🎵 Oração pela Família — Padre Zezinho</span>
+    </div>
+  </div>
+
+  <div class="rodape">Andreia &amp; Nilo — com amor, fé e música 🎶</div>
+
+</div>
+
+</body>
+</html>
